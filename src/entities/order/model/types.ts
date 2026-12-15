@@ -17,7 +17,6 @@ export interface Customer {
 
 export interface Order {
   id: string
-  /** ISO-дата створення */
   createdAt: string
   customer: Customer
   items: OrderItem[]
