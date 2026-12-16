@@ -4,7 +4,7 @@ import { useCartStore } from '@/entities/cart'
 import { orderRepository, useOrderStore, type Customer, type Order } from '@/entities/order'
 
 /**
- * Мутація «оформити замовлення»: pending-стан, помилка, повторна спроба.
+ * Мутація «оформлення замовлення»: pending-стан, помилка, повторна спроба.
  * Після успіху — замовлення потрапляє в історію, кошик очищується.
  */
 export function usePlaceOrder() {
