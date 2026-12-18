@@ -11,5 +11,4 @@ dist-ssr
 !.vscode/extensions.json
 coverage
 *.log
-TEAM_PLAN.md
-team-plan
+
